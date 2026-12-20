@@ -60,4 +60,3 @@ class AdapterTests(unittest.TestCase):
                     seen+=1
             a.step(obs,act(net,obs)[0])
         self.assertGreater(seen,0)
-
