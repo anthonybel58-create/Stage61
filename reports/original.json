@@ -1,0 +1,31 @@
+{
+  "verified": 84,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "torch": "2.10.0+cpu",
+  "result": {
+    "seed": 992100,
+    "profile": "normal",
+    "safe_pct": 33.46855983772819,
+    "violation": 0,
+    "unsafe_minutes": 0,
+    "deficit": 0.0,
+    "max_deficit": 0.0,
+    "productive_pct": 61.0,
+    "useful_pct": 25.0,
+    "blocked_pct": 2.0,
+    "idle_pct": 5.333333333333333,
+    "return_pct": 31.666666666666668,
+    "oxygen_g": 32.77798487840469,
+    "wait_oxygen_g": 1.0615341306539248,
+    "safe_kg": 812.0,
+    "timely_kg": 330.0,
+    "total_kg": 986.0,
+    "arbitrations": 1,
+    "decisions": 28,
+    "mandatory": 0,
+    "pruned": 0,
+    "raw_candidates": 91
+  }
+}
