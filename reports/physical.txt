@@ -1,0 +1,9 @@
+test_minute_balance (tests.test_physics.PhysicalTests.test_minute_balance) ... ok
+test_release_and_seed (tests.test_physics.PhysicalTests.test_release_and_seed) ... ok
+test_reward (tests.test_physics.PhysicalTests.test_reward) ... ok
+test_snapshot (tests.test_physics.PhysicalTests.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.201s
+
+OK
