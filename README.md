@@ -51,3 +51,4 @@ result.csv 为单回合指标，trace.csv 含决策时刻、船舶阶段、任�
     git clone -b main ./Stage61_backups/stage61-rebuild-v1.0-20261220.bundle Stage61-restored
     cd Stage61-restored
     .\start.cmd
+- stage61-rebuild-v1.0 稳定版通过回归及双场景启动检查，版本历史见 reports/version_history.md。
