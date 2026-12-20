@@ -1,0 +1,10 @@
+{
+  "command": [
+    "C:\\Users\\18253\\Documents\\mll\u6e14\u4e1a\u8bba\u6587\\Stage61\\scripts\\pilot_b04.py"
+  ],
+  "git": "b9446d847e90af54ec581fbec1cb0bdebfe82e29",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

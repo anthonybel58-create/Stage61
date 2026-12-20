@@ -1,0 +1,21 @@
+episodes.csv 210 identical
+decisions.csv 9808 identical
+paired.csv 20 identical
+      arm      p50      p95
+0    base  0.59420  1.03838
+1  base_B  0.79510  1.40112
+2  replan  0.60955  1.06055
+3    gate  0.77210  1.37496
+4    full  0.77900  1.43845
+               timely_kg  violation  batches
+arm    weight                               
+base   11         3168.0         15       35
+       29         3354.0         13       22
+base_B 11         3458.0          3        4
+       29         3545.0          3        5
+full   11         3481.0          3        4
+       29         3116.0          3        5
+gate   11         3407.0          3        4
+       29         3043.0          3        4
+replan 11         3212.0         12       17
+       29         3354.0         10       14

@@ -1,0 +1,20 @@
+test_mandatory (tests.test_agents.AgentTests.test_mandatory) ... ok
+test_models (tests.test_agents.AgentTests.test_models) ... ok
+test_sample (tests.test_agents.AgentTests.test_sample) ... ok
+test_source (tests.test_agents.AgentTests.test_source) ... ok
+test_boundary (tests.test_b04.AdapterTests.test_boundary) ... ok
+test_grid (tests.test_b04.AdapterTests.test_grid) ... ok
+test_legacy_dock (tests.test_b04.AdapterTests.test_legacy_dock) ... ok
+test_no_future (tests.test_b04.AdapterTests.test_no_future) ... ok
+test_transition (tests.test_b04.AdapterTests.test_transition) ... ok
+test_unload (tests.test_b04.AdapterTests.test_unload) ... ok
+test_steps (tests.test_equivalence.Equivalence.test_steps) ... ok
+test_minute_balance (tests.test_physics.PhysicalTests.test_minute_balance) ... ok
+test_release_and_seed (tests.test_physics.PhysicalTests.test_release_and_seed) ... ok
+test_reward (tests.test_physics.PhysicalTests.test_reward) ... ok
+test_snapshot (tests.test_physics.PhysicalTests.test_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.250s
+
+OK
