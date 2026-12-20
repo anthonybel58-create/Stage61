@@ -1,0 +1,2 @@
+mode,train_seed,update,events,agent_actions,episodes,safe_pct,violation_pct
+base,11,1,29,30,1,37.878787878787875,0.0
