@@ -1,0 +1,32 @@
+test_mandatory (tests.test_agents.AgentTests.test_mandatory) ... ok
+test_models (tests.test_agents.AgentTests.test_models) ... ok
+test_sample (tests.test_agents.AgentTests.test_sample) ... ok
+test_source (tests.test_agents.AgentTests.test_source) ... ok
+test_steps (tests.test_equivalence.Equivalence.test_steps) ... ok
+test_audit_detects_tampering (tests.test_physical_run.RunTests.test_audit_detects_tampering) ... ok
+test_replay (tests.test_physical_run.RunTests.test_replay) ... ok
+test_same_physical_inputs (tests.test_physical_run.RunTests.test_same_physical_inputs) ... ok
+test_minute_balance (tests.test_physics.PhysicalTests.test_minute_balance) ... ok
+test_release_and_seed (tests.test_physics.PhysicalTests.test_release_and_seed) ... ok
+test_reward (tests.test_physics.PhysicalTests.test_reward) ... ok
+test_snapshot (tests.test_physics.PhysicalTests.test_snapshot) ... ok
+test_anoxia (tests.test_tank.TankTests.test_anoxia) ... ok
+test_empty_reaeration (tests.test_tank.TankTests.test_empty_reaeration) ... ok
+test_equipment (tests.test_tank.TankTests.test_equipment) ... ok
+test_finite_reserve (tests.test_tank.TankTests.test_finite_reserve) ... ok
+test_limit_to_trigger (tests.test_tank.TankTests.test_limit_to_trigger) ... ok
+test_pump_out (tests.test_tank.TankTests.test_pump_out) ... ok
+test_clock (tests.test_transfer.TransferTests.test_clock) ... ok
+test_conservation_guard (tests.test_transfer.TransferTests.test_conservation_guard) ... ok
+test_do_boundary (tests.test_transfer.TransferTests.test_do_boundary) ... ok
+test_fractional_rate (tests.test_transfer.TransferTests.test_fractional_rate) ... ok
+test_inputs (tests.test_transfer.TransferTests.test_inputs) ... ok
+test_interrupted_work (tests.test_transfer.TransferTests.test_interrupted_work) ... ok
+test_queue_and_pause (tests.test_transfer.TransferTests.test_queue_and_pause) ... ok
+test_reject (tests.test_transfer.TransferTests.test_reject) ... ok
+test_second_voyage (tests.test_transfer.TransferTests.test_second_voyage) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.174s
+
+OK

@@ -1,0 +1,96 @@
+{
+  "config": {
+    "ships": 2,
+    "water_l": 3000,
+    "max_air_lpm": 120,
+    "air_lpm": 90,
+    "capacity_kg": 100,
+    "density_limit": 30,
+    "load_kg_min": 20,
+    "unload_kg_min": 30,
+    "distance_m": 900,
+    "speed_m_min": 100,
+    "initial_do": 7,
+    "saturation": 8,
+    "kla_min": 0.06,
+    "demand_mg_kg_h": 300,
+    "handling_factor": 1.4,
+    "travel_factor": 1.1,
+    "threshold": 5,
+    "reserve_mg": 0,
+    "limit_mg_min": 600,
+    "efficiency": 0.6,
+    "trigger": 6
+  },
+  "seeds": [
+    6101,
+    6102,
+    6103,
+    6104
+  ],
+  "horizon": 150,
+  "backup_mg_per_ship": 3000,
+  "outages": {
+    "air": [],
+    "loading_stop": [
+      {
+        "device": "load",
+        "start": 2,
+        "end": 8,
+        "ship": null
+      }
+    ],
+    "receiver_stop": [
+      {
+        "device": "unload",
+        "start": 15,
+        "end": 37,
+        "ship": null
+      }
+    ],
+    "delay": [
+      {
+        "device": "sail",
+        "start": 6,
+        "end": 18,
+        "ship": 0
+      }
+    ],
+    "pump_failure": [
+      {
+        "device": "pump",
+        "start": 0,
+        "end": 60,
+        "ship": 0
+      }
+    ],
+    "combined": [
+      {
+        "device": "pump",
+        "start": 0,
+        "end": 60,
+        "ship": 0
+      },
+      {
+        "device": "unload",
+        "start": 15,
+        "end": 37,
+        "ship": null
+      }
+    ],
+    "backup": [
+      {
+        "device": "pump",
+        "start": 0,
+        "end": 60,
+        "ship": 0
+      },
+      {
+        "device": "unload",
+        "start": 15,
+        "end": 37,
+        "ship": null
+      }
+    ]
+  }
+}
