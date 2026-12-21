@@ -1,3 +1,5 @@
+> [最新物理环境成果、数据与复现入口](reports/current_progress.md) · 本分支保留以下冻结版说明。
+
 # Stage 61 活鱼转运仿真
 
 本项目独立恢复原始 Stage 61。原始代码、CSV 和权重放在 legacy/current，原始验证说明在 legacy/SMOKE_TEST.md。不要在原始目录运行写入程序。
