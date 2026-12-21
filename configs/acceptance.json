@@ -1,0 +1,150 @@
+{
+  "seeds": [
+    6111,
+    6112,
+    6113,
+    6114,
+    6115,
+    6116,
+    6117,
+    6118
+  ],
+  "minutes": 150,
+  "job_count": 8,
+  "kg_range": [
+    65,
+    80
+  ],
+  "release_gap": 4,
+  "deadline_offset": 65,
+  "old_supply_g_h": 11,
+  "reserve_mg": 3000,
+  "scenarios": {
+    "normal": [],
+    "wait": [
+      [
+        "unload",
+        12,
+        50
+      ]
+    ],
+    "pump": [
+      [
+        "pump",
+        0,
+        60,
+        0
+      ]
+    ],
+    "load_pause": [
+      [
+        "load",
+        2,
+        8
+      ]
+    ],
+    "unload_pause": [
+      [
+        "unload",
+        14,
+        26
+      ]
+    ],
+    "tie": [
+      [
+        "sail",
+        5,
+        "5+second_load",
+        0
+      ]
+    ],
+    "depleted": [
+      [
+        "pump",
+        0,
+        60,
+        0
+      ]
+    ],
+    "combined": [
+      [
+        "pump",
+        0,
+        60,
+        0
+      ],
+      [
+        "unload",
+        12,
+        50
+      ],
+      [
+        "sail",
+        6,
+        15,
+        1
+      ]
+    ],
+    "combined_backup": [
+      [
+        "pump",
+        0,
+        60,
+        0
+      ],
+      [
+        "unload",
+        12,
+        50
+      ],
+      [
+        "sail",
+        6,
+        15,
+        1
+      ]
+    ]
+  },
+  "backup": [
+    "depleted",
+    "combined_backup"
+  ],
+  "paired": [
+    "normal",
+    "wait"
+  ],
+  "levels": {
+    "mass_delta_kg": [
+      -10,
+      10
+    ],
+    "initial_do": [
+      6,
+      8
+    ],
+    "demand_mg_kg_h": [
+      240,
+      360
+    ],
+    "air_lpm": [
+      60,
+      120
+    ],
+    "water_l": [
+      2700,
+      3300
+    ],
+    "load_kg_min": [
+      15,
+      25
+    ],
+    "unload_kg_min": [
+      20,
+      40
+    ],
+    "speed_m_min": [
+      75,
+      125
+    ]
+  }
+}
