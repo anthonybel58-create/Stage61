@@ -1,0 +1,13 @@
+case,jobs,delayed,delay_min,earlier,late,new_late,negative,risk,infeasible,unknown,boundary,reserve,low_minutes
+normal,48,0,0,0,16,0,0,0,0,0,0,48,0
+sailing,48,40,264,0,16,0,0,0,0,0,0,48,0
+loading,48,48,384,0,16,0,0,0,0,0,0,48,0
+receiver,48,48,1528,0,48,32,2,2,0,0,1,45,0
+pump,48,0,0,0,16,0,24,8,16,0,0,24,239
+compound,48,48,1528,0,48,32,24,0,24,0,0,24,496
+independent,48,48,88,0,16,0,0,0,0,0,0,48,0
+absorbed,48,8,40,0,8,0,0,0,0,0,0,48,0
+reserve,48,0,0,0,16,0,18,2,16,0,3,27,203
+stress_only,48,0,0,0,16,0,9,9,0,0,3,36,0
+isolated,16,8,8,0,0,0,0,0,0,0,0,16,0
+censored,48,0,0,0,0,0,0,0,0,48,0,0,0

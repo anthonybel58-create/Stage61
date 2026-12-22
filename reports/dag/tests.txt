@@ -1,0 +1,54 @@
+test_backup_after_depletion (tests.test_acceptance.Acceptance.test_backup_after_depletion) ... ok
+test_long_wait_and_pump_recovery (tests.test_acceptance.Acceptance.test_long_wait_and_pump_recovery) ... ok
+test_randomized_balance (tests.test_acceptance.Acceptance.test_randomized_balance) ... ok
+test_tightest_capacity (tests.test_acceptance.Acceptance.test_tightest_capacity) ... ok
+test_mandatory (tests.test_agents.AgentTests.test_mandatory) ... ok
+test_models (tests.test_agents.AgentTests.test_models) ... ok
+test_sample (tests.test_agents.AgentTests.test_sample) ... ok
+test_source (tests.test_agents.AgentTests.test_source) ... ok
+test_actual_graph_isolation (tests.test_dag_trials.TrialTests.test_actual_graph_isolation) ... ok
+test_dynamic_incident (tests.test_dag_trials.TrialTests.test_dynamic_incident) ... ok
+test_forecast_does_not_change_dispatch (tests.test_dag_trials.TrialTests.test_forecast_does_not_change_dispatch) ... ok
+test_hand_calculation (tests.test_dag_trials.TrialTests.test_hand_calculation) ... ok
+test_diamond (tests.test_dependency.GraphTests.test_diamond) ... ok
+test_pause_and_absorption (tests.test_dependency.GraphTests.test_pause_and_absorption) ... ok
+test_depleted (tests.test_design.DesignTests.test_depleted) ... ok
+test_one_factor (tests.test_design.DesignTests.test_one_factor) ... ok
+test_ties (tests.test_design.DesignTests.test_ties) ... ok
+test_steps (tests.test_equivalence.Equivalence.test_steps) ... ok
+test_corruption (tests.test_ledger_v11.LedgerTests.test_corruption) ... ok
+test_pause_recovery (tests.test_ledger_v11.LedgerTests.test_pause_recovery) ... ok
+test_hand (tests.test_life.LifeTests.test_hand) ... ok
+test_signs (tests.test_life.LifeTests.test_signs) ... ok
+test_guard (tests.test_pairing.PairTests.test_guard) ... ok
+test_same_tasks_and_times (tests.test_pairing.PairTests.test_same_tasks_and_times) ... ok
+test_audit_detects_tampering (tests.test_physical_run.RunTests.test_audit_detects_tampering) ... ok
+test_replay (tests.test_physical_run.RunTests.test_replay) ... ok
+test_same_physical_inputs (tests.test_physical_run.RunTests.test_same_physical_inputs) ... ok
+test_minute_balance (tests.test_physics.PhysicalTests.test_minute_balance) ... ok
+test_release_and_seed (tests.test_physics.PhysicalTests.test_release_and_seed) ... ok
+test_reward (tests.test_physics.PhysicalTests.test_reward) ... ok
+test_snapshot (tests.test_physics.PhysicalTests.test_snapshot) ... ok
+test_anoxia (tests.test_tank.TankTests.test_anoxia) ... ok
+test_empty_reaeration (tests.test_tank.TankTests.test_empty_reaeration) ... ok
+test_equipment (tests.test_tank.TankTests.test_equipment) ... ok
+test_finite_reserve (tests.test_tank.TankTests.test_finite_reserve) ... ok
+test_limit_to_trigger (tests.test_tank.TankTests.test_limit_to_trigger) ... ok
+test_pump_out (tests.test_tank.TankTests.test_pump_out) ... ok
+test_all_minutes (tests.test_task_analysis.AnalysisTests.test_all_minutes) ... ok
+test_no_future_assumed (tests.test_task_analysis.AnalysisTests.test_no_future_assumed) ... ok
+test_reorder (tests.test_task_analysis.AnalysisTests.test_reorder) ... ok
+test_clock (tests.test_transfer.TransferTests.test_clock) ... ok
+test_conservation_guard (tests.test_transfer.TransferTests.test_conservation_guard) ... ok
+test_do_boundary (tests.test_transfer.TransferTests.test_do_boundary) ... ok
+test_fractional_rate (tests.test_transfer.TransferTests.test_fractional_rate) ... ok
+test_inputs (tests.test_transfer.TransferTests.test_inputs) ... ok
+test_interrupted_work (tests.test_transfer.TransferTests.test_interrupted_work) ... ok
+test_queue_and_pause (tests.test_transfer.TransferTests.test_queue_and_pause) ... ok
+test_reject (tests.test_transfer.TransferTests.test_reject) ... ok
+test_second_voyage (tests.test_transfer.TransferTests.test_second_voyage) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 2.828s
+
+OK
