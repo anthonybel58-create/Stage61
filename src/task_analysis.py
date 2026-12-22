@@ -43,15 +43,6 @@ def analyze(env, history, request, *, announced=(), reference=None, earliest=Non
         rows.extend(shadow.step(request(shadow)))
     nodes, edges, actual = build(env.cfg, env.jobs, rows, earliest)
     times = solve(nodes, edges, stops)
-    # External dispatch holds, including a missed opportunity before now,
-    # are not a physical resource constraint. Treat them as explicit releases.
-    holds = dict(earliest or {})
-    for v, (start, _) in actual.items():
-        if v[1] == 'load' and start > times[v][0]:
-            holds[v[0]] = start
-    if holds != (earliest or {}):
-        nodes, edges, actual = build(env.cfg, env.jobs, rows, holds)
-        times = solve(nodes, edges, stops)
     for v, (s, f) in actual.items():
         if times[v][0] != s or (f is not None and times[v][1] != f):
             raise ArithmeticError(('service timing', v, times[v], actual[v]))

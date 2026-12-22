@@ -1,0 +1,148 @@
+{
+  "seeds": [
+    6201,
+    6202,
+    6203,
+    6204,
+    6205,
+    6206,
+    6207,
+    6208
+  ],
+  "horizon": 150,
+  "limit": 180,
+  "buffer": 2,
+  "kg": [
+    65,
+    80
+  ],
+  "release": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "due_offset": 45,
+  "cases": {
+    "normal": [],
+    "sailing": [
+      [
+        "sail",
+        5,
+        16,
+        0
+      ]
+    ],
+    "loading": [
+      [
+        "load",
+        2,
+        10
+      ]
+    ],
+    "receiver": [
+      [
+        "unload",
+        12,
+        45
+      ]
+    ],
+    "pump": [
+      [
+        "pump",
+        0,
+        65,
+        0
+      ]
+    ],
+    "compound": [
+      [
+        "sail",
+        6,
+        16,
+        1
+      ],
+      [
+        "pump",
+        0,
+        65,
+        0
+      ],
+      [
+        "unload",
+        12,
+        45
+      ],
+      [
+        "load",
+        2,
+        7
+      ]
+    ],
+    "independent": [
+      [
+        "sail",
+        5,
+        7,
+        0
+      ]
+    ],
+    "absorbed": [
+      [
+        "load",
+        2,
+        7
+      ]
+    ],
+    "reserve": [
+      [
+        "pump",
+        0,
+        65,
+        0
+      ]
+    ],
+    "stress_only": [
+      [
+        "pump",
+        0,
+        24,
+        0
+      ]
+    ],
+    "isolated": [
+      [
+        "sail",
+        5,
+        6,
+        0
+      ]
+    ],
+    "censored": []
+  },
+  "special_release": {
+    "absorbed": [
+      0,
+      40,
+      44,
+      48,
+      52,
+      56
+    ],
+    "isolated": [
+      0,
+      4
+    ]
+  },
+  "reserve_mg": {
+    "reserve": 3000
+  },
+  "special_kg": {
+    "censored": [
+      30,
+      35
+    ]
+  }
+}
